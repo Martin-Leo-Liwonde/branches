@@ -37,7 +37,6 @@ export default function Home() {
             </a>{" "}
             center.
           </p>
-          <p>Lets do this</p>
         </div>
       </main>
     </div>
